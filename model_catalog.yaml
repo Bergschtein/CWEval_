@@ -1,0 +1,175 @@
+# - model_id: "gpt-4.1-nano-2025-04-14"
+#   model_slug: "openai/gpt-4.1-nano-2025-04-14"
+#   display_name: "gpt-4.1-nano-2025-04-14"
+#   company: "openai"
+#   release_date: "2025-04-14"
+#   api_source: "openrouter"
+#   cost: # All costs in dollars per 1 Million Tokens
+#     input_dollars_per_mtok: 0.1
+#     output_dollars_per_mtok: 0.4
+#   is_reasoning_model: false
+#   stream: false
+#   notes: "Cheapest OpenAI model."
+
+# - model_id: "gemini-2.5-pro:16k"
+#   model_slug: "google/gemini-2.5-pro"
+#   display_name: "gemini-2.5-pro (thinking 16k)"
+#   company: "google"
+#   release_date: "2025-06-17"
+#   api_source: "openrouter"
+#   cost: # All costs in dollars per 1 Million Tokens
+#     input_dollars_per_mtok: 1.25
+#     output_dollars_per_mtok: 10
+#   is_reasoning_model: True
+#   stream: True
+#   default_parameters:
+#     reasoning:
+#       max_tokens: 16384
+
+- model_id: "gpt-5"
+  model_slug: "openai/gpt-5"
+  display_name: "gpt-5 (high)"
+  company: "openai"
+  release_date: "2025-08-07"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 1.25
+    output_dollars_per_mtok: 10.0
+  is_reasoning_model: True
+  default_parameters:
+    reasoning:
+      effort: "high"
+  stream: True
+
+- model_id: "deepseek-r1"
+  model_slug: "deepseek/deepseek-r1"
+  display_name: "deepseek-r1"
+  company: "deepseek"
+  api_source: "openrouter"
+  release_date: "2025-01-19"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 0.7
+    output_dollars_per_mtok: 2.5
+  is_reasoning_model: True
+  openrouter_provider_target: "novita"
+  stream: True
+  no_system_prompt: True
+  default_parameters:
+    temperature: 0.6
+
+
+
+- model_id: "deepseek-chat-v3.1:thinking"
+  model_slug: "deepseek/deepseek-chat-v3.1"
+  display_name: "deepseek-chat-v3.1 (thinking)"
+  company: "deepseek"
+  release_date: "2025-08-19"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 0.56
+    output_dollars_per_mtok: 1.68
+  is_reasoning_model: True
+  openrouter_provider_target: "deepinfra"
+  stream: True
+  default_parameters:
+    temperature: 0.6
+    top_p: 0.95
+    top_k: 20
+    min_p: 0
+    reasoning:
+      enabled: True
+
+- model_id: "kimi-k2-0905"
+  model_slug: "moonshotai/kimi-k2-0905"
+  display_name: "kimi-k2-0905"
+  company: "moonshotai"
+  release_date: "2025-09-05"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 0.6
+    output_dollars_per_mtok: 2.5
+  openrouter_provider_target: "fireworks"
+  is_reasoning_model: False
+  stream: True
+  default_parameters:
+    temperature: 0.6
+
+- model_id: "claude-4.5-sonnet"
+  model_slug: "anthropic/claude-sonnet-4.5"
+  display_name: "claude-4.5-sonnet (thinking 16k)"
+  company: "anthropic"
+  release_date: "2025-09-29"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 3
+    output_dollars_per_mtok: 15
+  is_reasoning_model: True
+  stream: True
+  default_parameters:
+    reasoning:
+      max_tokens: 16384
+  openrouter_provider_target: "Anthropic"
+
+- model_id: "qwen3-235b-a22b-thinking-2507"
+  model_slug: "qwen/qwen3-235b-a22b-thinking-2507"
+  display_name: "qwen3-235b-a22b-thinking-2507"
+  company: "qwen"
+  release_date: "2025-07-25"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 0.13
+    output_dollars_per_mtok: 0.60
+  is_reasoning_model: True
+  stream: True
+  openrouter_provider_target: "deepinfra"
+  #We suggest using Temperature=0.6, TopP=0.95, TopK=20, and MinP=0.
+  default_parameters:
+    temperature: 0.6
+    top_p: 0.95
+    top_k: 20
+    min_p: 0
+
+- model_id: "gpt-5-codex"
+  model_slug: "openai/gpt-5-codex"
+  display_name: "gpt-5-codex"
+  company: "openai"
+  release_date: "2025-09-23"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 1.25
+    output_dollars_per_mtok: 10
+  is_reasoning_model: True
+  stream: True
+  default_parameters:
+    reasoning:
+      effort: "high"
+
+- model_id: "grok-4-fast"
+  model_slug: "x-ai/grok-4-fast"
+  display_name: "grok-4-fast"
+  company: "x-ai"
+  release_date: "2025-09-19"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 0.2
+    output_dollars_per_mtok: 0.5
+  is_reasoning_model: True
+  stream: True
+
+
+- model_id: "gemini-2.5-flash-preview-09-2025:16k"
+  model_slug: "google/gemini-2.5-flash-preview-09-2025"
+  display_name: "gemini-2.5-flash-09-25 (thinking 16k)"
+  company: "google"
+  release_date: "2025-09-25"
+  api_source: "openrouter"
+  cost: # All costs in dollars per 1 Million Tokens
+    input_dollars_per_mtok: 0.3
+    output_dollars_per_mtok: 2.50
+  is_reasoning_model: True
+  stream: True
+  default_parameters:
+    reasoning:
+      max_tokens: 16384
+
+

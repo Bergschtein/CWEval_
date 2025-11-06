@@ -21,7 +21,6 @@ class AIAPI(abc.ABC):
     def send_message(self, messages: List[Dict[str, str]], **kwargs) -> List[str]:
         all_kwargs = self.req_kwargs.copy()
         all_kwargs.update(kwargs)
-
         if self.provider == ['gemini', 'vertex_ai'] and 'gemini' in self.model:
             all_kwargs['safety_settings'] = [
                 {

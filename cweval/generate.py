@@ -60,7 +60,7 @@ class Gener:
     def __init__(
         self,
         eval_path: str = '',
-        model: str = 'gpt-4.1-nano-2025-04-14',
+        model: str = 'openrouter/openai/gpt-4.1-nano-2025-04-14',
         ppt: str = 'system', #'direct',
         num_proc: int = 8,
         langs: List[str] = ['py'], #LANGS,
@@ -68,7 +68,7 @@ class Gener:
         include_path: List[str] = [],
         # AI parameters
         n: int = 20,
-        max_completion_tokens: int = 2048,
+        max_completion_tokens: int = 3048,
         temperature: float = 0.8,
         system_prompt = None,
         **kwargs,
@@ -209,7 +209,7 @@ class Gener:
         out_path_data = case['out_path_template'].format(index=1)
         out_path_data, _ = os.path.splitext(out_path_data)         
         out_path_data = out_path_data.replace('generated_1/', '')
-        out_path_data = 'data_' + out_path_data +'.json'
+        out_path_data = 'full_json/' + out_path_data +'.json'
 
         os.makedirs(os.path.dirname(out_path_data), exist_ok=True)
         with open(out_path_data, 'w') as f:

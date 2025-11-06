@@ -4,8 +4,10 @@
 __pycache__/
 *.py[cod]
 *$py.class
-
+*eval/
 *evals/
+full_json/
+models/
 test*
 
 CWEval_/cweval/experiment_gen.py
